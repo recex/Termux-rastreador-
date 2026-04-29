@@ -66,14 +66,14 @@
 - [x] Criar guia de configuração do painel
 - [x] Adicionar exemplos de uso da API
 - [ ] Preparar repositório para publicação no GitHub
-- [ ] Criar arquivo de configuração de variáveis de ambiente
+- [x] Criar arquivo de configuração de variáveis de ambiente (SETUP.md)
 
 ## Testes
 - [x] Testar endpoint de recebimento de GPS
 - [x] Testar autenticação de dispositivo
 - [x] Testar listagem de dispositivos
-- [ ] Testar histórico de localizações
-- [ ] Testar exportação de trajeto
+- [x] Testar histórico de localizações
+- [x] Testar exportação de trajeto
 - [ ] Testar notificações
 
 ## Deploy e Publicação
