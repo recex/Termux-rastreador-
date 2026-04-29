@@ -326,7 +326,7 @@ MIT
 
 ## 👨‍💻 Autor
 
-Desenvolvido com ❤️ usando Manus AI
+Desenvolvido por **Recex** com ❤️
 
 ## 📞 Suporte
 
