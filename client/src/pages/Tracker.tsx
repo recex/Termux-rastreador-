@@ -18,15 +18,15 @@ export default function Tracker(props: RouteComponentProps<{ deviceId: string }>
   const { data: devices } = trpc.device.list.useQuery();
   const { data: latestLocation } = trpc.location.latest.useQuery(
     { deviceId: deviceIdNum },
-    { enabled: !!deviceIdNum }
+    { enabled: !!deviceIdNum, refetchInterval: 5000 }
   );
   const { data: locationHistory } = trpc.location.history.useQuery(
     { deviceId: deviceIdNum, limit: 100 },
-    { enabled: !!deviceIdNum }
+    { enabled: !!deviceIdNum, refetchInterval: 10000 }
   );
   const { data: alerts } = trpc.location.alerts.useQuery(
     { deviceId: deviceIdNum, limit: 50 },
-    { enabled: !!deviceIdNum }
+    { enabled: !!deviceIdNum, refetchInterval: 15000 }
   );
 
   const device = devices?.find((d) => d.id === deviceIdNum);
@@ -105,6 +105,24 @@ export default function Tracker(props: RouteComponentProps<{ deviceId: string }>
                           const lng = parseFloat(latestLocation.longitude);
                           map.setCenter({ lat, lng });
                           map.setZoom(15);
+
+                          if (locationHistory && locationHistory.length > 1) {
+                            const path = locationHistory
+                              .map((loc) => ({
+                                lat: parseFloat(loc.latitude),
+                                lng: parseFloat(loc.longitude),
+                              }))
+                              .reverse();
+
+                            new window.google.maps.Polyline({
+                              path,
+                              geodesic: true,
+                              strokeColor: "#00FFFF",
+                              strokeOpacity: 0.7,
+                              strokeWeight: 2,
+                              map,
+                            });
+                          }
 
                           new window.google.maps.Marker({
                             position: { lat, lng },

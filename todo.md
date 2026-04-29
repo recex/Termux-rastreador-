@@ -33,8 +33,8 @@
 ## Mapa Interativo
 - [x] Integrar Google Maps com componente Map.tsx
 - [x] Exibir marcador da localização atual do dispositivo
-- [ ] Desenhar trilha/rota com polyline mostrando caminho percorrido
-- [ ] Implementar atualização em tempo real (WebSocket ou polling)
+- [x] Desenhar trilha/rota com polyline mostrando caminho percorrido
+- [x] Implementar atualização em tempo real (WebSocket ou polling)
 - [x] Adicionar zoom automático para localização atual
 - [x] Mostrar informações de precisão (accuracy) do GPS
 
