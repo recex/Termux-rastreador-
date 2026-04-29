@@ -25,9 +25,9 @@
 
 ## Design Visual - Plantas Matemáticas
 - [x] Implementar background com grid fino e fórmulas decorativas
-- [ ] Criar componentes com wireframe em ciano pastel e rosa suave
+- [ ] Criar componentes com wireframe em ciano pastel e rosa suave (cards, borders)
 - [ ] Definir tipografia: títulos sans-serif preta + labels monoespaçados
-- [ ] Adicionar diagramas geométricos delicados como elementos visuais
+- [ ] Adicionar diagramas geométricos delicados como elementos visuais (polyline, markers)
 - [x] Implementar tema claro com branco como fundo principal
 
 ## Mapa Interativo
@@ -77,6 +77,6 @@
 - [ ] Testar notificações
 
 ## Deploy e Publicação
-- [ ] Criar checkpoint final
-- [ ] Publicar no Manus
+- [x] Criar checkpoint final
+- [ ] Publicar no Manus (aguardando correção de erros TypeScript)
 - [ ] Exportar código para GitHub
